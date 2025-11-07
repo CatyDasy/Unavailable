@@ -21,21 +21,24 @@
     {% block content %}
     <h2 class="main__title">Sebutkan jumlah perangkat yang menggunakan listrik:</h2>
     <ul class="list" id="list">
-      <li class="list__item">
-        <a href="4">
-          <img class="item__img" src="../static/img/battery.svg" alt="battery">
-          <span>3-5 perangkat</span></a>
-      </li>
-      <li class="list__item">
-        <a href="7">
-          <img class="item__img" src="../static/img/battery.svg" alt="battery">
-          <span>6-8 perangkat</span></a>
-      </li>
-      <li class="list__item">
-        <a href="12">
-          <img class="item__img" src="../static/img/battery.svg" alt="battery">
-          <span>10+ perangkat</span></a>
-      </li>
+<li class="list__item">
+  <a href={{size + lights + "/3" }}>
+    <img class="item__img" src="../static/img/battery.svg" alt="battery">
+    <span>3-5 perangkat</span>
+  </a>
+</li>
+<li class="list__item">
+  <a href={{size + lights + "/7" }}>
+    <img class="item__img" src="../static/img/battery.svg" alt="battery">
+    <span>6-8 perangkat</span>
+  </a>
+</li>
+<li class="list__item">
+  <a href={{size + lights + "/12" }}>
+    <img class="item__img" src="../static/img/battery.svg" alt="battery">
+    <span>10+ perangkat</span>
+  </a>
+</li>
       <!--  -->
     </ul>
     {% endblock %}
@@ -45,3 +48,4 @@
   </footer>
 </body>
 </html>
+
